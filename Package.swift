@@ -3,21 +3,21 @@
 
 import PackageDescription
 
-let commonVersion: Version = "24.35.5"
-let navNativeVersion: Version = "324.35.5"
+let commonVersion: Version = "24.37.0"
+let navNativeVersion: Version = "324.37.0"
 
-let version = "3.35.5"
+let version = "3.37.0"
 
-let binaries = ["MapboxCoreMaps": "999ad3cd475a542b7fac6b4fd4b688a31f528c24bb0fc100c784600a19b3eac4", 
-"MapboxDirections": "a3a20bbbd88ccb74938f9a1b6872ca6a2b293ffa0987c7836bb36c965fa28219", 
-"MapboxMaps": "73a6ff1d19cbe17680de21b89ce126cce0e570431d99e3630dc025553fbf8a86", 
-"MapboxNavigationCore": "96c22c43753a86a34c69e5e4a3c5b3ae613bfa40d3a91e7fcc85c1c959b49e5d", 
-"MapboxNavigationUIKit": "703edfb151db1df0aac98f73d7c3cd24b991afe600f441a0028a759cbb6cdbed", 
-"_MapboxNavigationHelpers": "a80de9baf7822d12184f88196c4a5f942ab6956038f8a25db4f3036223cbac25", 
-"_MapboxNavigationLocalization": "01eea207609d7a19dc4c7e92a9e6a424a1c894e73db42301eb46b1f5e7da54ad", 
+let binaries = ["MapboxCoreMaps": "7767ba7e627b22fda241941966ba44800414d066d155c77e8bd1669dc3157c42", 
+"MapboxDirections": "e592cb9adca84ca9a6ed00b24b9acefa55eb93b8e06b44768b3140f4423fc218", 
+"MapboxMaps": "ab05f6d7f66fd3726a0241d50a56825582d116de557c90d3084c33c9fd09529e", 
+"MapboxNavigationCore": "7b32e4ec20afdaa8e7dfc9d71b49fdc2701bda65b9b1518ff4aa2a35a78e37bb", 
+"MapboxNavigationUIKit": "ec33413a45fe95e8ce34dced6f993b85a1d75d8c0d5fc14af8cdce0245edd54f", 
+"_MapboxNavigationHelpers": "e2fdadc2100c1e2a91bd2e1a6dfc26ff1d74c0247cf1a1d4198c0531eafae979", 
+"_MapboxNavigationLocalization": "2aadc7b7eda8bbab7d111b205ac580a7d89b6734439c08c0f8c0ae5f6c4e29c5", 
  ]
 
-let libraries = ["MapboxNavigationCustomRoute": "b5da94dac6a6b0d0b0378cb876495f91956763690e5afbb6e59194e548ea6436", 
+let libraries = ["MapboxNavigationCustomRoute": "8a249c2ca18de6addd75e1787ffda3d013622924bf836d118ec2086e2ecf111b", 
  ]
 
 enum FrameworkType {
